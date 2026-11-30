@@ -1,0 +1,12 @@
+{
+  "@@locale": "ar",
+  "appTitle": "فيرا",
+  "dashboardWelcome": "مرحباً بك في فيرا",
+  "dashboardSubtitle": "نظامك الذكي لإدارة أعمالك ومخزونك",
+  "dashboardProductsTitle": "المنتجات",
+  "dashboardProductsSubtitle": "إدارة المنتجات والأصناف والباركود",
+  "dashboardInventoryTitle": "المخزون",
+  "dashboardInventorySubtitle": "متابعة الكميات وحركة المخزون",
+  "dashboardSalesTitle": "المبيعات",
+  "dashboardSalesSubtitle": "إدارة نقاط البيع والفواتير"
+}

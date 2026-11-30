@@ -1,0 +1,12 @@
+{
+    "@@locale": "en",
+    "appTitle": "VYRA",
+    "dashboardWelcome": "Welcome to VYRA",
+  "dashboardSubtitle": "Your smart system to manage your business and inventory",
+  "dashboardProductsTitle": "Products",
+  "dashboardProductsSubtitle": "Manage products, categories, and barcodes",
+  "dashboardInventoryTitle": "Inventory",
+  "dashboardInventorySubtitle": "Track stock quantities and movements",
+  "dashboardSalesTitle": "Sales",
+  "dashboardSalesSubtitle": "Manage POS and sales invoices"
+}
